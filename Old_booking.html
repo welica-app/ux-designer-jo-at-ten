@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>The old booking</title>
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100vh;background:#e4e6f0;color:#1c2333;font:16px/1.45 Arial,Helvetica,sans-serif}
+main{max-width:960px;margin:0 auto;padding:28px 20px 40px;display:flex;flex-wrap:wrap;gap:36px;align-items:flex-start;justify-content:center}
+.side{flex:1 1 300px;max-width:440px}.side h1{font-size:28px;line-height:1.2;margin:6px 0 12px}.side p{margin:0 0 14px}
+.side button{display:block;width:100%;text-align:left;font:inherit;background:#fff;color:#3d3fb8;border:1.5px solid #8d95a8;border-radius:14px;padding:14px 16px;margin:0 0 12px;cursor:pointer}.side button b{display:block}.side button[aria-pressed=true]{border:3px solid #3d3fb8;padding:12.5px 14.5px}
+.side button:focus-visible{outline:3px solid #1c2333;outline-offset:2px}
+.list{background:#fff;border:1px solid #8d95a8;border-radius:14px;padding:14px 16px}.list h2{font-size:16px;margin:0 0 8px}.list dl{margin:0;display:grid;grid-template-columns:64px 1fr;gap:4px 8px}.list dt{font-weight:700}.list dd{margin:0}.list p{margin:10px 0 0;font-weight:700}
+.phone{flex:none;width:min(390px,100%);height:760px;background:#fff;border:11px solid #1c2333;border-radius:52px;display:flex;flex-direction:column;overflow:hidden;padding-bottom:14px}
+.bar{display:flex;justify-content:space-between;padding:14px 26px 6px;font-weight:700;font-size:15px}.app{padding:8px 20px 10px;border-bottom:1px solid #ccc;color:#555;font-size:14px}
+/* the page of the shop, as it is today */
+#s{flex:1;display:flex;flex-direction:column;padding:22px 18px 6px;text-align:center;font-size:15px;color:#333}
+#s h2{font-weight:400;font-size:21px;margin:0 0 6px;color:#222}#s.done h2{font-size:30px;font-weight:700;margin-top:26px;line-height:1.2}
+#s small{color:#9aa0a8;font-size:12px}#s .t{display:block;width:100%;margin:10px 0 0;padding:15px;border:1px solid #999;background:#fff;font:inherit;text-align:left;cursor:pointer}#s .t:first-of-type{margin-top:22px}
+#s label{display:block;text-align:left;margin:16px 0 0;font-size:14px}#s input{display:block;width:100%;margin-top:4px;padding:12px;border:1px solid #999;font:16px Arial,Helvetica,sans-serif;border-radius:0}
+#s table{width:100%;margin:20px 0;border-collapse:collapse;background:#f0f0f0;text-align:left}#s td{padding:8px 12px}#s td:first-child{width:76px;color:#555}
+#s .ok{margin-top:auto;width:100%;padding:15px;border:0;background:#d4d4d4;font:inherit;color:#222;cursor:pointer}#s .err{color:#9aa0a8;font-size:12px;margin:12px 0 0}
+#s button:focus-visible,#s input:focus-visible{outline:2px solid #1c2333}
+</style></head><body><main>
+<section class="phone" aria-label="Phone"><div class="bar"><span>9:20</span><span id="net">4G</span></div><div class="app">Repair booking</div><div id="s" aria-live="polite"></div></section>
+<section class="side"><h1>The old booking</h1>
+<p>You are Jo Lee. The switch of your desk lamp sticks. You would like to bring it to the shop at 10:00 on Tuesday.</p>
+<p>Press a route to begin. You can start it again as often as you like.</p>
+<button id="A" aria-pressed="false"><b>Route A</b>Nobody else wants 10:00</button>
+<button id="B" aria-pressed="false"><b>Route B</b>Somebody else wants 10:00 too</button>
+<button id="look" aria-expanded="false"><b>Look behind the counter</b><span id="lt">Open the shop's list</span></button>
+<div class="list" id="list" hidden></div></section>
+</main><script>
+"use strict";
+let route=null,time=null,form={},booked=null,other=false,busy=false,run=0;
+const $=id=>document.getElementById(id),esc=t=>t.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+function list(){const who=t=>booked&&booked.time===t?esc(booked.name)+", "+esc(booked.item)+", "+esc(booked.fault)+". Receipt R41":(t==="10:00"&&other?"Another customer":"free");
+  $("list").innerHTML="<h2>The shop's list, Tuesday 12 May</h2><dl><dt>10:00</dt><dd>"+who("10:00")+"</dd><dt>10:30</dt><dd>"+who("10:30")+"</dd></dl><p>Bookings for you: "+(booked?1:0)+"</p>"}
+function show(h,done){const s=$("s");s.className=done?"done":"";s.innerHTML=h;list()}
+const table=r=>"<table>"+r.map(([a,b])=>"<tr><td>"+a+"</td><td>"+esc(b)+"</td></tr>").join("")+"</table>";
+function idle(){show('<h2>Repair booking</h2><small>Press a route beside the phone.</small>')}
+function times(){show('<h2>Appointment time</h2><small>Tuesday 12 May</small><button class="t">10:00</button><button class="t">10:30</button>');
+  document.querySelectorAll("#s .t").forEach(b=>b.onclick=()=>{time=b.textContent;details()})}
+function details(){show('<h2>Your information</h2><label>Name<input id="name" autocomplete="off"></label><label>Item<input id="item" autocomplete="off"></label><label>Fault<input id="fault" autocomplete="off"></label><p class="err" id="e"></p><button class="ok">Next</button>');
+  $("name").focus({preventScroll:true});const go=()=>{const v=["name","item","fault"].map(i=>$(i).value.trim());if(v.some(x=>!x)){$("e").textContent="Please fill in all three.";return}form={name:v[0],item:v[1],fault:v[2]};if(route==="B")other=true;check()};
+  document.querySelector("#s .ok").onclick=go;$("s").onkeydown=e=>{if(e.key==="Enter"&&e.target.tagName==="INPUT"){e.preventDefault();go()}}}
+function check(){$("s").onkeydown=null;show('<h2>Please check</h2>'+table([["Day","Tuesday 12 May"],["Time",time],["Name",form.name],["Item",form.item],["Fault",form.fault]])+'<button class="ok">OK</button>');
+  document.querySelector("#s .ok").onclick=()=>{if(busy)return;busy=true;const r=run;setTimeout(()=>{if(r!==run)return;busy=false;(other&&time==="10:00")?after():last()},2000)}}
+function after(){show('<h2>Thank you, '+esc(form.name.split(" ")[0])+'! Booked</h2>'+table([["Day","Tuesday 12 May"],["Time",time]])+'<small>'+time+' is no longer available. Please begin again.</small><button class="ok">Start again</button>',true);
+  document.querySelector("#s .ok").onclick=()=>{form={};time=null;times()}}
+function last(){booked={time,...form};show('<h2>Thank you, '+esc(form.name.split(" ")[0])+'! Booked</h2>'+table([["Day","Tuesday 12 May"],["Time",time],["Door","Front door"],["Receipt","R41"]])+'<small>You can close this page now.</small>',true)}
+function start(r){run++;busy=false;route=r;time=null;form={};booked=null;other=false;["A","B"].forEach(i=>$(i).setAttribute("aria-pressed",i===r));times()}
+$("A").onclick=()=>start("A");$("B").onclick=()=>start("B");
+$("look").onclick=()=>{const o=$("list").hidden;$("list").hidden=!o;$("look").setAttribute("aria-expanded",o);$("lt").textContent=o?"Close the shop's list":"Open the shop's list"};
+idle();
+</script></body></html>

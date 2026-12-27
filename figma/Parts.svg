@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2026" height="924" viewBox="0 0 2026 924">
+<rect id="Ground" x="0" y="0" width="2026" height="924" rx="0" fill="#E4E6F0"/>
+<g id="Empty phone">
+ <rect id="Frame" x="29" y="29" width="412" height="866" rx="56" fill="#1C2333"/>
+ <rect id="Screen" x="40" y="40" width="390" height="844" rx="46" fill="#FFFFFF"/>
+ <text id="Clock" x="66" y="70.7" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700" fill="#1C2333">9:20</text>
+ <rect id="Signal" x="346" y="68" width="4" height="4" rx="1" fill="#1C2333"/>
+ <rect id="Signal" x="352" y="64" width="4" height="8" rx="1" fill="#1C2333"/>
+ <rect id="Signal" x="358" y="60" width="4" height="12" rx="1" fill="#1C2333"/>
+ <rect id="Signal" x="364" y="56" width="4" height="16" rx="1" fill="#1C2333"/>
+ <rect id="Battery" x="377" y="57" width="27" height="14" rx="4" fill="none" stroke="#1C2333" stroke-width="1.3"/>
+ <rect id="Charge" x="379.5" y="59.5" width="17" height="9" rx="2" fill="#1C2333"/>
+ <rect id="Shop sign" x="60" y="96" width="30" height="30" rx="9" fill="#3D3FB8"/>
+ <path id="Lamp" d="M69 117 L75 105 L81 117" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+ <text id="Shop name" x="100" y="116.7" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700" fill="#1C2333">The Repair Shop</text>
+ <rect id="Line" x="40" y="138" width="390" height="1" rx="0" fill="#DCDFE8"/>
+ <rect id="Home bar" x="170" y="869" width="130" height="5" rx="2.5" fill="#1C2333"/>
+</g>
+<text id="Name of the part" x="500" y="56.7" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="400" fill="#5A6376">Big words, 28</text>
+<text id="Big words" x="500" y="94.9" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="700" fill="#1C2333">Big words</text>
+<text id="Name of the part" x="500" y="144.7" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="400" fill="#5A6376">Middle words, 20</text>
+<text id="Middle words" x="500" y="176.1" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="700" fill="#1C2333">Middle words</text>
+<text id="Name of the part" x="500" y="223.7" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="400" fill="#5A6376">Text, 16</text>
+<g id="Text">
+ <text x="500" y="251.7" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="400" fill="#1C2333">A line of text</text>
+ <text x="500" y="273.7" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="400" fill="#1C2333">and a second line</text>
+</g>
+<text id="Name of the part" x="500" y="318.7" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="400" fill="#5A6376">Icons</text>
+<g id="Icon: tick">
+ <ellipse id="Circle" cx="528" cy="358" rx="28" ry="28" fill="#3D3FB8"/>
+ <path id="Tick" d="M517 359 L525 367 L540 350" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g id="Icon: waiting">
+ <ellipse id="Circle" cx="604" cy="358" rx="28" ry="28" fill="#ECECFB"/>
+ <ellipse id="Dot" cx="592.5" cy="358.5" rx="3.5" ry="3.5" fill="#3D3FB8"/>
+ <ellipse id="Dot" cx="604.5" cy="358.5" rx="3.5" ry="3.5" fill="#3D3FB8"/>
+ <ellipse id="Dot" cx="616.5" cy="358.5" rx="3.5" ry="3.5" fill="#3D3FB8"/>
+</g>
+<g id="Icon: attention">
+ <ellipse cx="680" cy="358" rx="28" ry="28" fill="#FFF1D6"/>
+ <text x="680" y="367.9" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="700" fill="#1C2333" text-anchor="middle">!</text>
+</g>
+<text id="Name of the part" x="500" y="424.7" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="400" fill="#5A6376">Summary</text>
+<g id="Summary">
+ <rect x="500" y="436" width="350" height="108" rx="14" fill="#F2F3F7"/>
+ <text x="516" y="467.7" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="400" fill="#1C2333">Label</text>
+ <text x="612" y="467.7" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700" fill="#1C2333">Words</text>
+ <text x="516" y="495.7" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="400" fill="#1C2333">Label</text>
+ <text x="612" y="495.7" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700" fill="#1C2333">Words</text>
+ <text x="516" y="523.7" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="400" fill="#1C2333">Label</text>
+ <text x="612" y="523.7" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700" fill="#1C2333">Words</text>
+</g>
+<text id="Name of the part" x="882" y="56.7" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="400" fill="#5A6376">Main button</text>
+<g id="Main button">
+ <rect x="882" y="68" width="350" height="54" rx="14" fill="#3D3FB8"/>
+ <text x="1057" y="100.7" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">Main button</text>
+</g>
+<text id="Name of the part" x="882" y="160.7" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="400" fill="#5A6376">Second button</text>
+<g id="Second button">
+ <rect x="882" y="172" width="350" height="54" rx="14" fill="#FFFFFF" stroke="#3D3FB8" stroke-width="1.5"/>
+ <text x="1057" y="204.7" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700" fill="#3D3FB8" text-anchor="middle">Second button</text>
+</g>
+<text id="Name of the part" x="882" y="264.7" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="400" fill="#5A6376">Button that cannot be pressed</text>
+<g id="Button that cannot be pressed">
+ <rect x="882" y="276" width="350" height="54" rx="14" fill="#DCDFE8"/>
+ <text x="1057" y="308.7" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700" fill="#1C2333" text-anchor="middle">Words</text>
+</g>
+<text id="Name of the part" x="882" y="368.7" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="400" fill="#5A6376">Time button</text>
+<g id="Time button">
+ <rect x="882" y="380" width="350" height="64" rx="14" fill="#FFFFFF" stroke="#8D95A8" stroke-width="1.5"/>
+ <text x="898" y="417.7" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700" fill="#3D3FB8">0:00</text>
+ <text x="994" y="417.7" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="400" fill="#3D3FB8">More words</text>
+</g>
+<text id="Name of the part" x="882" y="482.7" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="400" fill="#5A6376">Time that cannot be pressed</text>
+<g id="Time that cannot be pressed">
+ <rect x="882" y="494" width="350" height="64" rx="14" fill="#DCDFE8"/>
+ <text x="898" y="531.7" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700" fill="#1C2333">0:00</text>
+ <text x="994" y="531.7" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="400" fill="#1C2333">More words</text>
+</g>
+<text id="Name of the part" x="1264" y="56.7" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="400" fill="#5A6376">Field</text>
+<g id="Field">
+ <text id="Label" x="1264" y="84.7" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700" fill="#1C2333">Label</text>
+ <g id="Value">
+  <rect x="1264" y="96" width="350" height="52" rx="12" fill="#FFFFFF" stroke="#8D95A8" stroke-width="1.5"/>
+  <text x="1280" y="127.7" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="400" fill="#1C2333">Words</text>
+ </g>
+</g>
+<text id="Name of the part" x="1264" y="186.7" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="400" fill="#5A6376">Message box, calm</text>
+<g id="Message box, calm">
+ <rect x="1264" y="198" width="350" height="74" rx="14" fill="#ECECFB"/>
+ <text x="1280" y="228.7" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700" fill="#1C2333">First line</text>
+ <text x="1280" y="252.7" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="400" fill="#1C2333">Second line</text>
+</g>
+<text id="Name of the part" x="1264" y="310.7" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="400" fill="#5A6376">Message box, attention</text>
+<g id="Message box, attention">
+ <rect x="1264" y="322" width="350" height="74" rx="14" fill="#FFF1D6"/>
+ <text x="1280" y="352.7" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700" fill="#1C2333">First line</text>
+ <text x="1280" y="376.7" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="400" fill="#1C2333">Second line</text>
+</g>
+<text id="Name of the part" x="1646" y="56.7" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="400" fill="#5A6376">Beside the phone: the shop's list</text>
+<g id="The shop&#x27;s list">
+ <rect x="1646" y="68" width="350" height="78" rx="14" fill="#FFFFFF" stroke="#8D95A8" stroke-width="1"/>
+ <text x="1662" y="100.7" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700" fill="#1C2333">The shop's list</text>
+ <text x="1662" y="124.7" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="400" fill="#1C2333">Bookings for Jo: 0</text>
+</g>
+<text id="Name of the part" x="1646" y="184.7" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="400" fill="#5A6376">Beside the phone: a note</text>
+<g id="Note for the developer">
+ <rect x="1646" y="196" width="350" height="130" rx="14" fill="#FFF1D6"/>
+ <text x="1662" y="230.7" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700" fill="#1C2333">Note for the developer</text>
+ <text x="1662" y="254.7" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="400" fill="#1C2333">This screen shows when:</text>
+ <text x="1662" y="278.7" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="400" fill="#1C2333">The button does:</text>
+ <text x="1662" y="302.7" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="400" fill="#1C2333">What stays saved:</text>
+</g>
+</svg>
